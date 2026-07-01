@@ -1,0 +1,38 @@
+crear una rama
+git checkout -b login
+
+git add .
+git commit -m "Formulario de login"
+git push -u origin login
+
+Cuando terminas
+Volver a main:
+git checkout main
+git pull
+
+Fusionar:
+git merge login
+
+Subir:
+git push
+
+Eliminar rama local:
+git branch -d login
+
+Eliminar rama remota:
+git push origin --delete dashboard
+
+Si trabajas desde casa y desde otro lugar
+GitHub funciona como punto central.
+Antes de empezar:
+git pull
+
+Después de trabajar:
+git add .
+git commit -m "Avance del día"
+git push
+
+Al llegar a otra computadora:
+git pull
+
+y continúas donde te quedaste.
