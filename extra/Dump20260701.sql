@@ -79,14 +79,6 @@ LOCK TABLES `usuario` WRITE;
 INSERT INTO `usuario` VALUES (1,'Juan Carlos','juanC@hotmail.com','abcd1234','NORMAL','2026-06-17 22:46:49'),(2,'Darwin Galindo','darwin@gmial.com','12345','NORMAL','2026-06-23 20:04:15');
 /*!40000 ALTER TABLE `usuario` ENABLE KEYS */;
 UNLOCK TABLES;
-
---
--- Dumping events for database 'taskflow0626'
---
-
---
--- Dumping routines for database 'taskflow0626'
---
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -97,4 +89,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-07-01 18:22:02
+-- Dump completed on 2026-08-20 12:46:18

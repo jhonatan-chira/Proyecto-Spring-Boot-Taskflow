@@ -80,4 +80,10 @@ public class UsuarioController {
         Usuario usuario = repository.findById(id).orElseThrow(EntityNotFoundException::new);
         repository.delete(usuario);
     }
+
+    @GetMapping("/{idUsuarios}/tareas")
+    List<Tarea> obtenerTarea(@PathVariable Integer idUsuarios){
+        Usuario usuario = repository.findById(idUsuarios).orElseThrow(EntityNotFoundException::new);
+        return usuario.getTareas();
+    }
 }

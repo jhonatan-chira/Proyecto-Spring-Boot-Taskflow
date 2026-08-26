@@ -64,7 +64,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8080/api/usuarios/1",
+							"raw": "http://localhost:8080/api/usuarios/1/tareas",
 							"protocol": "http",
 							"host": [
 								"localhost"
@@ -73,7 +73,8 @@
 							"path": [
 								"api",
 								"usuarios",
-								"1"
+								"1",
+								"tareas"
 							]
 						}
 					},
@@ -182,7 +183,7 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8080/api/tareas/2",
+							"raw": "http://localhost:8080/api/tareas",
 							"protocol": "http",
 							"host": [
 								"localhost"
@@ -190,8 +191,7 @@
 							"port": "8080",
 							"path": [
 								"api",
-								"tareas",
-								"2"
+								"tareas"
 							]
 						}
 					},
